@@ -14,7 +14,7 @@
     "team": "core",
     "bio_short": "Pesquisador da FIOCRUZ-RO/CCSRO, coordenador do ecossistema ClimaSUS e do pacote climasus4r.",
     "active": true,
-    "order": 1
+    "order": 4
   },
   {
     "id": "thaua-menezes",
@@ -31,7 +31,7 @@
     "team": "core",
     "bio_short": "Desenvolvedor R/Python do ecossistema ClimaSUS.",
     "active": true,
-    "order": 2
+    "order": 3
   },
   {
     "id": "marlon-faria",
@@ -48,7 +48,7 @@
     "team": "core",
     "bio_short": "Desenvolvedor sênior R/Python do ecossistema ClimaSUS.",
     "active": true,
-    "order": 3
+    "order": 1
   },
   {
     "id": "joao-gobo",
@@ -198,7 +198,7 @@
     "institution_logo": "https://raw.githubusercontent.com/ByMaxAnjos/climasus4r/master/inst/figures/logo_inct.png",
     "role": "Project Contributor",
     "role_pt": "Contribuidor do Projeto",
-    "team": "contributors",
+    "team": "core",
     "bio_short": "Contribuidor do ecossistema ClimaSUS.",
     "active": true,
     "order": 12
