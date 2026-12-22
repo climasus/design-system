@@ -32,7 +32,7 @@ from pathlib import Path
 # ---------------------------------------------------------------------------
 
 def _repo_root() -> Path:
-    """Resolve a raiz do workspace (.CLIMA_SUS): pai de design-system/."""
+    """Resolve a raiz do workspace (climasus): pai de design-system/."""
     return Path(__file__).resolve().parent.parent
 
 
